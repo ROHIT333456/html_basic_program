@@ -1,0 +1,98 @@
+/* style for the body  */
+body {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(120deg, #ff0000, #1523fa);
+    background-color: wheat;
+}
+
+/* style for the heading  */
+.heading {
+    color: black;
+    background-color: white;
+    padding-left: 20px;
+    margin: 15px;
+    border-radius: 100px;
+}
+
+/* style  main container for the calculator  */
+#calculater {
+    font-family: "Playwrite FR Moderne", cursive;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    /* background: transparent; */
+    background-color: black;
+    border-radius: 14px;
+    box-shadow: 0px 3px 15px rgba(113, 115, 119, 1);
+    max-width: 400px;
+    overflow: hidden;
+}
+
+/* style for the display input */
+#display {
+    width: 320px;
+    padding: 10px 20px 10px 20px;
+    margin: 10px 20px 10px 20px;
+    border: none;
+    font-size: 2rem;
+    background-color: transparent;
+    border: none;
+    text-align: right;
+    /* background-color: hsl(0, 0%, 20%); */
+    color: white;
+
+}
+
+/* Grid layout for thr calculator key */
+#key {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 25px;
+}
+
+/* style for the all buttons */
+button {
+    height: 50px;
+    width: 50px;
+    /* border-radius: 50%; */
+    border: none;
+    margin-left: 14px;
+    background-color: transparent;
+    box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.5);
+    background-color: hsl(0, 0%, 30%);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* hover effect for buttons */
+button:hover {
+    background-color: hsl(0, 0%, 40%);
+}
+
+/* Active state for buttons */
+button:active {
+    background-color: hsl(0, 0%, 50%);
+}
+
+/* Specific style for operator */
+.operater-btn {
+    background-color: orange;
+}
+
+/* hover effect for operator */
+.operater-btn:hover {
+    background-color: hsl(35, 100%, 65%);
+}
+
+/* Active state for operator buttons */
+.operater-btn:active {
+    background-color: hsl(35, 100%, 75%);
+}

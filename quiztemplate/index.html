@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="container" id="quiz">
+
+            <div class="box" id="box"> 
+                <div class="cir"><h1>?</h1>
+                </div>
+                <h2 id="ques"></h2>
+            </div>
+           
+            <button class="button" id="a_text" onclick="submit(1)">Answer1
+                <div class="circle"></div>
+            </button>
+
+            <button class="button" id="b_text" onclick="submit(2)">Answer2
+                <div class="circle"></div>
+            </button>
+
+            <button class="button" id="c_text" onclick="submit(3)">Answer3
+                <div class="circle"></div>
+            </button>
+
+            <button class="button" id="d_text" onclick="submit(4)">Answer4
+                <div class="circle"></div>
+            </button>
+            <h1 id="quizend"></h1>
+            <h2 id="score"></h2>
+            <h2 id="right"></h2>
+            <h2 id="wrong"></h2>
+
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARITHEMETICS OPERATORS </title>
+
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+
+        .main {
+            height: 100vh;
+            width: 100wh;
+            background-color: aqua;
+        }
+
+        .main h1 {
+            text-align: center;
+            /* text-decoration-line: underline; */
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold';
+
+        }
+
+
+
+        .sum {
+
+            background-color: yellow;
+            border: 2px solid black;
+            margin-left: 20px;
+            margin-top: 60px;
+            height: 300px;
+            width: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+
+        }
+
+
+        .sum input {
+            height: 30px;
+            width: 200px;
+            border: 2px solid black;
+            text-align: center; 
+            font-size: 20px;
+        }
+
+        .sum button {
+            height: 40px;
+            width: 80px;
+            font-family: sans-serif;
+        }
+
+
+
+
+
+        .sub {
+
+            background-color: yellow;
+            border: 2px solid black;
+            margin-left: 20px;
+            margin-top: 60px;
+            height: 300px;
+            width: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+
+        }
+
+
+        .sub input {
+            height: 30px;
+            width: 200px;
+            border: 2px solid black;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        .sub button {
+            height: 40px;
+            width: 80px;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+
+        <p>ARITHIMETICS OPERATOS</p>
+
+        <div class="sum">
+            <p>Addition :-</p>
+            <input type="number" placeholder="Enter a value" id="a"><BR>
+            <input type="number" placeholder="Enter a value" id="b"><BR>
+            <button onclick="sum()">ADD</button><br>
+
+            <h2 id="Result"></h2>
+        </div>
+
+
+
+        <div class="sub">
+            <p>subtraction</p>
+            <input type="text" placeholder="Enter a value" id="p"><BR>
+            <input type="text" placeholder="Enter a value" id="q"><BR>
+            <button onclick="sub()">SUBTRACT</button><br>
+            <div id="Res"></div>
+
+        </div>
+
+    </div>
+
+
+
+    <script>
+        function sum() {
+
+            var x = document.getElementById("a").value;
+            var y = document.getElementById("b").value;
+
+            var m = parseInt(x);
+            var n = parseInt(y);
+
+            var c = m + n;
+
+            document.getElementById("Result").innerHTML = "Sum is :-" + c;
+        }
+
+
+        function sub() {
+
+            var a1 = document.getElementById("p").value;
+            var a2 = document.getElementById("q").value;
+
+            var c1 = a1 - a2;
+
+            document.getElementById("Res").innerHTML = "subtract is :-" + c1;
+        }
+
+    </script>
+</body>
+
+</html>

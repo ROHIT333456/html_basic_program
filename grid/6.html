@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        
+        }
+        body{
+            background-color: #372c30; 
+        }
+        .main{
+            height: 500px;
+            width: 500px;
+            position: relative;
+            background-color: #372c30;                                                                          
+            margin:   120px auto;
+            transform: rotate(45deg);
+    
+        }
+       .top{
+        height: 100px;
+        width: 100%;
+        background-color: #81cab2;
+        display: flex;
+        
+       }
+       .right{
+        height: 100px;
+        width: 60%;
+        background-color: #e6613d;
+        transform: rotate(90deg);
+        position: absolute;
+        left: 300px;
+        top: 200px;
+
+       }
+       .bottom{
+        height: 100px;
+        width: 100%;
+        background-color: #beb6ab;
+        position: absolute;
+        bottom: -1px;
+        display: flex;
+       }
+       .left{
+        height: 100px;
+        width: 60%;
+        background-color: #01abeb;
+        position: absolute;
+        transform: rotate(90deg);
+        right: 300px;
+
+        top: 200px;
+       }
+       .t-left{
+        height: inherit;
+        width: 20%;
+        background-color: #02a9b1;
+       }
+       .t-right{
+        height: inherit;
+        width: 20%;
+        background-color: #905942;
+        margin-left: 60%;
+       }
+       .b-left{
+        height: inherit;
+        width: 20%;
+        background-color: #0483a9;
+       }
+       .b-right{
+        height: inherit;
+        width: 20%;
+        background-color: #b7492b;
+         margin-left: 60%; 
+       }
+       .heading{
+        position: absolute;
+        right: 160px;
+        top: 220px;
+        transform: rotate(-45deg); 
+        color: white;
+       }
+       span{
+        color:green;
+       }
+
+
+
+
+
+         
+    </style>
+</head>
+<body>
+    <div class="main"> 
+        <div class="top">
+            <div class="t-left"></div>
+            <div class="t-right"></div>
+        </div>
+       <h1 class="heading">HTML <span>&</span> CSS </h1> 
+        <div class="right"></div>
+        <div class="bottom">
+            <div class="b-left"></div>
+            <div class="b-right"></div>
+
+        </div>
+        <div class="left"></div> 
+    </div>
+   
+</body>
+</html>

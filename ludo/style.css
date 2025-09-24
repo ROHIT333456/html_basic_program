@@ -1,0 +1,514 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    height: 100vh;
+    width: 100%;
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    height: 90%;
+    width: 60%;
+    /* background-color: blue; */
+}
+.top{
+    height: 40%;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+}
+.t-left{
+    height: 100%;
+    width: 40%;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black; 
+}
+.t-middle{
+    height: 100%;
+    width: 20%;
+    /* background-color: black; */
+    border-top: 3px solid black ;
+    border-bottom: 3px solid black ;
+    display: flex;
+}
+.t-m-left{
+    height: 100%;
+    width: 33.3%;
+    background-color: white;
+}
+.a{
+    height: 16.67%;
+    width: 100%;
+    border-right: 3px solid black;
+}
+.c{
+    border-bottom: 3px solid black;
+}
+.t-m-middle{
+    height: 100%;
+    width: 33.3%;
+    background-color: lightgreen;
+}
+.a2{
+    height: 16.67%;
+    width: 100%;
+    border-right: 3px solid black;
+}
+.c1{
+    border-bottom: 3px solid black;
+}
+.b1{
+    background-color: white;
+}
+.t-m-right{
+    height: 100%;
+    width: 33.3%;
+    background-color: white;
+}
+.t-right{
+    height: 100%;
+    width: 40%;
+    background-color: lightgreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black;
+}
+.a3{
+    height: 16.67%;
+    width: 100%;
+    border-bottom: 3px solid black;
+}
+.b9{
+    background-color: lightgreen;
+}
+.t-i-right{
+    height: 70%;
+    width: 70%;
+    background-color: white;
+    display: grid;
+    grid-template-columns: repeat(2 ,1fr);
+    padding: 25px 0 0 40px;
+    border: 3px solid black;
+}
+.e-cir{
+    height: 60px;
+    width: 60px;
+    background-color: lightgreen;
+    border-radius: 50%;
+    border: 3px solid black;
+
+}
+.f-cir{
+    height: 60px;
+    width: 60px;
+    background-color: lightgreen;
+    border-radius: 50%;
+    border: 3px solid black;
+
+
+
+}
+.g-cir{
+    height: 60px;
+    width: 60px;
+    background-color: lightgreen;
+    border-radius: 50%;
+    border: 3px solid black;
+
+
+
+}
+.h-cir{
+    height: 60px;
+    width: 60px;
+    background-color: lightgreen;
+    border-radius: 50%;
+    border: 3px solid black;
+
+
+
+}
+.t-i-left{
+    height: 70%;
+    width: 70%;
+    background-color: white;
+    display: grid;
+    grid-template-columns: repeat(2 ,1fr);
+    padding: 25px 0 0 40px;
+    border: 3px solid black;
+
+}
+.a-cir{
+    height: 60px;
+    width: 60px;
+    background-color: red;
+    border-radius: 50%;
+    border: 3px solid black;
+
+}
+.b-cir{
+    height: 60px;
+    width: 60px;
+    background-color: red;
+    border-radius: 50%;
+    border: 3px solid black;
+
+
+
+}
+.c-cir{
+    height: 60px;
+    width: 60px;
+    background-color: red;
+    border-radius: 50%;
+    border: 3px solid black;
+
+
+
+}
+.d-cir{
+    height: 60px;
+    width: 60px;
+    background-color: red;
+    border-radius: 50%;
+    border: 3px solid black;
+
+
+
+}
+.middle{
+    height: 20%;
+    width: 100%;
+    background-color: red;
+    display: flex;
+}
+.m-left{
+    height: 100%;
+    width: 40%;
+    background-color: green;
+    border-left: 3px solid black;
+}
+
+.m-l-left{
+    height: 33.3%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+}
+.a4{
+    height: 100%;
+    width: 16.67%;
+    border-right: 3px solid black;
+}
+.b2{
+    background-color: red;
+}
+
+.m-l-middle{
+    height: 33.3%;
+    width: 100%;
+    background-color: red;
+    display: flex;
+    border-top: 3px solid black;
+
+}
+.a5{
+    height: 100%;
+    width: 16.67%;
+    border-right: 3px solid black;
+}
+.b3{
+    background-color: white;
+    
+}
+
+.m-l-right{
+    height: 33.3%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    border-top: 3px solid black;
+}
+.a6{
+    height: 100%;
+    width: 16.67%;
+    border-right: 3px solid black;
+
+}
+.m-middle{
+    height: 100%;
+    width: 20%;
+    background-color: blue;
+    display: flex;
+    place-items: center;
+}
+.m-right{
+    height: 100%;
+    width: 40%;
+    background-color: orange;
+    border-left: 3px solid black;
+}
+.m-r-left{
+    height: 33.3%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    border-bottom: 3px solid black;
+}
+.a7{
+    height: 100%;
+    width: 16.67%;
+    border-right: 3px solid black;
+}
+.m-r-middle{
+    height: 33.3%;
+    width: 100%;
+    background-color: yellow;
+    display: flex;
+    border-bottom: 3px solid black;  
+}
+
+.a8{
+    height: 100%;
+    width: 16.67%;
+    border-right: 3px solid black;
+}
+.b6{
+    background-color: white;
+}
+.m-r-right{
+    height: 33.3%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+}
+.a9{
+    height: 100%;
+    width: 16.67%;
+    border-right: 3px solid black;
+}
+.b7{
+    background-color: yellow;
+}
+
+
+
+
+.bottom{
+    height: 40%;
+    width: 100%;
+    background-color: chartreuse;
+    display: flex;
+}
+.b-left{
+    height: 100%;
+    width: 40%;
+    background-color: skyblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black;
+}
+.b-middle{
+    height: 100%;
+    width: 20%;
+    background-color: white;
+    display: flex;
+    border-top: 3px solid black;
+
+}
+.b-m-left{
+    height: 100%;
+    width: 33.3%;
+    background-color: white;
+    border-right: 3px solid black;
+}
+.a10{
+    height: 16.67%;
+    width: 100%;
+    border-bottom: 3px solid black;
+}
+.b-m-middle{
+    height: 100%;
+    width: 33.3%;
+    background-color: skyblue;
+    border-right: 3px solid black;
+
+}
+.b5{
+    background-color: white;
+}
+.a11{
+    height: 16.67%;
+    width: 100%;
+    border-bottom: 3px solid black;
+}
+
+
+.b-m-right{
+    height: 100%;
+    width: 33.3%;
+    background-color: white;
+
+}
+.b-right{
+    height: 100%;
+    width: 40%;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black;
+}
+.b-i-left{
+    height: 70%;
+    width: 70%;
+    background-color: white;
+    display: grid;
+    grid-template-columns: repeat(2 ,1fr);
+    padding: 25px 0 0 40px;
+    border: 3px solid black;
+}
+.a12{
+    height: 16.67%;
+    width: 100%;
+    border-bottom: 3px solid black
+}
+.b8{
+    background-color: skyblue;
+}
+.i-cir{
+    height: 60px;
+    width: 60px;
+    background-color: skyblue;
+    border-radius: 50%;
+    border: 3px solid black;
+
+}
+.j-cir{
+    height: 60px;
+    width: 60px;
+    background-color: skyblue;
+    border-radius: 50%;
+    border: 3px solid black;
+
+
+
+}
+.k-cir{
+    height: 60px;
+    width: 60px;
+    background-color: skyblue;
+    border-radius: 50%;
+    border: 3px solid black;
+}
+.l-cir{
+    height: 60px;
+    width: 60px;
+    background-color: skyblue;
+    border-radius: 50%;
+    border: 3px solid black;
+
+
+
+}
+.b-i-right{
+    height: 70%;
+    width: 70%;
+    background-color: white;
+    display: grid;
+    grid-template-columns: repeat(2 ,1fr);
+    padding: 25px 0 0 40px;
+    border: 3px solid black;
+}
+.m-cir{
+    height: 60px;
+    width: 60px;
+    background-color: yellow;
+    border-radius: 50%;
+    border: 3px solid black;
+
+}
+.n-cir{
+    height: 60px;
+    width: 60px;
+    background-color: yellow;
+    border-radius: 50%;
+    border: 3px solid black;
+
+
+
+}
+.o-cir{
+    height: 60px;
+    width: 60px;
+    background-color: yellow;
+    border-radius: 50%;
+    border: 3px solid black;
+}
+.p-cir{
+    height: 60px;
+    width: 60px;
+    background-color: yellow;
+    border-radius: 50%;
+    border: 3px solid black;
+}
+
+.m-middle{
+    display: flex;
+    place-items: center;
+    position: relative;
+}
+.c3{
+    margin: 0;
+    padding: 0;
+    border-left: 68px solid transparent;
+    border-right: 68px solid transparent;
+    border-bottom: 92px solid red;
+    transform: rotate(90deg);
+    position: absolute;
+    right: 71px;
+}
+.c4{
+    margin: 0;
+    padding: 0;
+    border-left: 92px solid transparent;
+    border-right: 92px solid transparent;
+    border-bottom: 69px solid skyblue;
+    /* transform: rotate(180deg); */
+    position: absolute;
+    top: 65px;
+}
+.c5{
+    margin: 0;
+    padding: 0;
+    border-left: 68px solid transparent;
+    border-right: 68px solid transparent;
+    border-bottom: 92px solid yellow;
+    transform: rotate(-90deg);
+    position: absolute;
+    left: 71px;
+}
+.c6{
+    margin: 0;
+    padding: 0;
+    border-left: 92px solid transparent;
+    border-right: 92px solid transparent;
+    border-bottom: 69px solid lightgreen;
+     transform: rotate(-180deg); 
+     position: absolute;
+     bottom: 65px;
+} @media (max-width:500px) {
+    .main{
+        background-color: black;
+        }
+}

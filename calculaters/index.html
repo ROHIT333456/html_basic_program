@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Meta tag for responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Link to external CSS stylesheet -->
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+FR+Moderne:wght@100..400&display=swap"
+        rel="stylesheet">
+    <title>calculator</title>
+</head>
+
+<body>
+
+    <!-- create calculator parent  -->
+    <div id="calculater">
+
+        <!-- heading of the calculator -->
+        <h1 class="heading">welcome to calculate</h1>
+
+        <!-- Display area to  show the input and result -->
+        <input type="text" id="display" placeholder="0" readonly>
+
+        <!-- Container for the calculator key -->
+        <div id="key">
+
+            <!-- Button to clear the display -->
+            <button onclick="cleardisolay()" class="operater-btn">AC</button>
+
+            <!-- Button to add percentage sign to the display -->
+            <button onclick="appendToDisolay('%')" class="operater-btn">%</button>
+
+            <!-- Button to delete the last character from the display -->
+            <button onclick="deleteDisolay('DEL')" class="operater-btn">DEL</button>
+
+            <!-- Button to add division sign to the display -->
+            <button onclick="appendToDisolay('/')" class="operater-btn">/</button>
+
+            <!-- Number button to add respective digits to the display -->
+            <button onclick="appendToDisolay('7')">7</button>
+            <button onclick="appendToDisolay('8')">8</button>
+            <button onclick="appendToDisolay('9')">9</button>
+
+            <!-- Button to add multiplication sign to the display -->
+            <button onclick="appendToDisolay('*')" class="operater-btn">*</button>
+
+            <button onclick="appendToDisolay('4')">4</button>
+            <button onclick="appendToDisolay('5')">5</button>
+            <button onclick="appendToDisolay('6')">6</button>
+
+            <!-- Button to add subtraction sign to the display -->
+            <button onclick="appendToDisolay('-')" class="operater-btn">-</button>
+
+            <button onclick="appendToDisolay('1')">1</button>
+            <button onclick="appendToDisolay('2')">2</button>
+            <button onclick="appendToDisolay('3')">3</button>
+
+            <!-- Button to add Addition sign to the display -->
+            <button onclick="appendToDisolay('+')" class="operater-btn">+</button>
+
+            <button onclick="appendToDisolay('00')">00</button>
+            <button onclick="appendToDisolay('0')">0</button>
+
+            <!-- Button to calculate the result -->
+            <button onclick="calculate()">=</button>
+
+            <!-- Button to add decimal point to the display -->
+            <button onclick="appendToDisolay('.')" class="operater-btn">.</button>
+
+        </div>
+    </div>
+
+    <!-- link  to the external javascript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

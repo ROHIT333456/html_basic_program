@@ -1,0 +1,132 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .container {
+      width: 100vw;
+      min-height: 100vh;
+      /* background-color: blue; */
+      display: flex;
+      flex-direction: column;
+      padding: 10px; /* optional padding for mobile */
+      gap: 10px;     /* spacing between main sections */
+    }
+
+    /* Top and bottom sections */
+    .top,
+    .botton {
+      display: flex;
+      width: 100%;
+      height: 50vh;  /* desktop height */
+      gap: 10px;
+    }
+
+    /* Top-left and top-right */
+    .top-left {
+      width: 50%;
+      height: 100%;
+      background-color: brown;
+    }
+
+    .top-right {
+      width: 50%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .right-top {
+      flex: 1;
+      background-color: yellow;
+    }
+
+    .right-bottom {
+      display: flex;
+      flex: 1;
+      gap: 10px;
+    }
+
+    .botton-left-right {
+      flex: 1;
+      background-color: antiquewhite;
+    }
+
+    .botton-right-right {
+      flex: 1;
+      background-color: cadetblue;
+    }
+
+    /* Bottom-left and bottom-right */
+    .botton-left {
+      width: 50%;
+      display: flex;
+      gap: 10px;
+    }
+
+    .bottom-left-top {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      /* background-color: darkgoldenrod; */
+    }
+
+    .botton-left-top {
+      flex: 1;
+      background-color: red;
+    }
+
+    .botton-botton-left {
+      flex: 1;
+      background-color: gold;
+    }
+
+    .botton-right-botton {
+      flex: 1;
+      background-color: crimson;
+    }
+
+    .bottom-right {
+      width: 50%;
+      background-color: pink;
+    }
+
+    h1 {
+      text-align: center;
+      padding-top: 20%;
+    }
+
+    /* ✅ Mobile Responsive */
+    @media (max-width: 768px) {
+      .top,
+      .botton,
+      .right-bottom,
+      .botton-left {
+        flex-direction: column;
+        height: auto;       /* natural height */
+      }
+
+      .top-left,
+      .top-right,
+      .right-top,
+      .botton-left-right,
+      .botton-right-right,
+      .botton-left,
+      .bottom-left-top,
+      .botton-left-top,
+      .botton-botton-left,
+      .botton-right-botton,
+      .bottom-right {
+        width: 100%;
+        height: auto;
+        min-height: 150px;   /* taller blocks for mobile */
+        margin-bottom: 12px; /* spacing like cart items */
+      }
+
+      h1 {
+        padding: 30px 0;  /* better vertical spacing */
+      }
+    }

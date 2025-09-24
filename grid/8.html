@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     <style>
+          /* Setting the background color to yellow and and centering content vertically and horizontally */
+          body {
+               background-color: yellow;
+               display: grid;
+               place-items: center;
+               min-height: 100vh;
+          }
+          /* Main container with specified height and width */
+          .main {
+               height: 550px;
+               width: 550px;
+               /* background-color: yellow; */
+          }
+          /* First row of traingles */
+          .first {
+               width: 450px;
+               height: 125px;
+               margin-left: 50px;
+               display: grid;
+               place-items: center;
+               /* background-color: black;  */
+               position: relative;
+
+          }
+          /* Styling for each triangle in the first row */
+          .f-first {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #645189;
+               position: absolute;
+               left: 20px;
+               /* display: flex; */
+               text-align: center;
+
+          }
+
+          .f-second {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #8a6a8f;
+               position: absolute;
+               left: 90px;
+               transform: rotate(180deg);
+
+          }
+
+          .f-third {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #ffffff;
+               position: absolute;
+               left: 160px;
+          }
+
+          .f-fourth {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #8a6a8f;
+               position: absolute;
+               left: 230px;
+               transform: rotate(180deg);
+
+          }
+
+          .f-fifth {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #dfaec3;
+               position: absolute;
+               left: 300px;
+          }
+          /* Second row of traingles */
+          .second {
+               width: 550px;
+               height: 125px;
+               /* background-color: blue; */
+               display: grid;
+               place-items: center;
+               position: relative;
+          }
+          /* Styling for each triangle in the second row */
+          .s-first {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #05597d;
+               position: absolute;
+               left: 0px;
+          }
+
+          .s-second {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #1482cf;
+               position: absolute;
+               left: 70px;
+               transform: rotate(180deg);
+          }
+
+          .s-third {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #ffffff;
+               position: absolute;
+               left: 140px;
+
+          }
+
+          .s-fourth {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #ffffff;
+               position: absolute;
+               left: 210px;
+               transform: rotate(180deg);
+          }
+
+          .s-fifth {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #ffffff;
+               position: absolute;
+               left: 280px;
+          }
+
+          .s-sixth {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #1482cf;
+               position: absolute;
+               left: 350px;
+               transform: rotate(180deg);
+          }
+
+          .s-seventh {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #43abac;
+               position: absolute;
+               left: 420px;
+
+          }
+          /* third row of triangles */
+          .third {
+               width: 550px;
+               height: 125px;
+               /* background-color: blue; */
+               display: grid;
+               place-items: center;
+               position: relative;
+          }
+          /* Styling for each triangle in the third row */
+          .th-first {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #19962e;
+               position: absolute;
+               left: 0px;
+               transform: rotate(180deg);
+
+
+          }
+
+          .th-second {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #04b854;
+               position: absolute;
+               left: 70px;
+          }
+
+          .th-third {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #ffffff;
+               position: absolute;
+               left: 140px;
+               transform: rotate(180deg);
+
+
+          }
+
+          .th-fourth {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #ffffff;
+               position: absolute;
+               left: 210px;
+          }
+
+          .th-fifth {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #ffffff;
+               position: absolute;
+               left: 280px;
+               transform: rotate(180deg);
+
+          }
+
+          .th-sixth {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #57c443;
+               position: absolute;
+               left: 350px;
+          }
+
+          .th-seventh {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #b2de57;
+               position: absolute;
+               left: 420px;
+               transform: rotate(180deg);
+          }
+          /* Fourth row of triangles */
+          .fourth {
+               width: 450px;
+               height: 125px;
+               margin-left: 50px;
+               display: grid;
+               place-items: center;
+               /* background-color: black;  */
+               position: relative;
+
+          }
+          /* Styling for each triangle in the fourth row */
+          .fo-first {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #d42d27;
+               border-bottom: 100px solid;
+               position: absolute;
+               left: 20px;
+               transform: rotate(180deg);
+
+          }
+
+          .fo-second {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #d6385b;
+               position: absolute;
+               left: 90px;
+
+          }
+
+          .fo-third {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #ffffff;
+               position: absolute;
+               left: 160px;
+               transform: rotate(180deg);
+
+          }
+
+          .fo-fourth {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #ed6823;
+               position: absolute;
+               left: 230px;
+
+          }
+
+          .fo-fifth {
+               margin: 0;
+               padding: 0;
+               border-left: 50px solid transparent;
+               border-right: 50px solid transparent;
+               border-bottom: 100px solid #fdc82e;
+               position: absolute;
+               left: 300px;
+               transform: rotate(180deg);
+
+          }
+
+          .h1 {
+               position: absolute;
+               top: 20px;
+               left: -11px;
+               transform: rotate(180deg);
+          }
+
+          .h2 {
+               position: absolute;
+               bottom: -85px;
+               left: -5px;
+          }
+
+          .h3 {
+               position: absolute;
+               bottom: -85px;
+               left: -13px;
+          }
+     </style>
+</head>
+
+<body>
+     <!-- Main container -->
+     <div class="main">
+          <!--  -->
+          <div class="first">
+
+               <div class="f-first"></div>
+               <div class="f-second"></div>
+               <div class="f-third"></div>
+               <div class="f-fourth"></div>
+               <div class="f-fifth"></div>
+          </div>
+
+          <div class="second">
+               <div class="s-first"></div>
+               <div class="s-second">
+                    <h1 class="h1">R</h1>
+               </div>
+               <div class="s-third">
+                    <h1 class="h3">O</h1>
+               </div>
+               <div class="s-fourth">
+                    <h1 class="h1">H</h1>
+               </div>
+               <div class="s-fifth">
+                    <h1 class="h2">I</h1>
+               </div>
+               <div class="s-sixth">
+                    <h1 class="h1">T</h1>
+               </div>
+               <div class="s-seventh"></div>
+          </div>
+
+          <div class="third">
+               <div class="th-first"></div>
+               <div class="th-second"></div>
+               <div class="th-third"></div>
+               <div class="th-fourth"></div>
+               <div class="th-fifth"></div>
+               <div class="th-sixth"></div>
+               <div class="th-seventh"></div>
+          </div>
+          <div class="fourth">
+               <div class="fo-first"></div>
+               <div class="fo-second"></div>
+               <div class="fo-third"></div>
+               <div class="fo-fourth"></div>
+               <div class="fo-fifth"></div>
+          </div>
+     </div>
+</body>
+
+</html>

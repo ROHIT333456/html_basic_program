@@ -1,0 +1,299 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main{
+    height: 100vh;
+    width: 100%;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+.container{
+    height: 100%;
+    width: 50%;
+    background-color: white;
+    /* margin:  auto; */
+}
+.navbar{
+    height: 10%;
+    width: 100%;
+    border-bottom: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4%;
+
+}
+.link{
+    text-decoration: none;
+    font-size: 15px;
+}
+.link:hover{
+    background:linear-gradient(45deg, red ,yellow);
+    /* border: 5px solid red; */
+    
+}
+.top{
+    height: 23.5%;
+    width: 100%;
+    /* background-color: yellow; */
+}
+.f-top{
+    height: 25%;
+    width: 100%;
+    display: flex;
+}
+.left{
+    height: 100%;
+    width: 32.5%;
+    border-bottom: 1px solid black;
+}
+.t-middle{
+    height: 100%;
+    width: 35%;
+    position: relative;
+
+}
+h1{
+    position: absolute;
+      left: 10px;
+    bottom: -17px;
+
+}
+.right{
+    height: 100%;
+    width: 32.5%;
+    border-bottom: 1px solid black;
+}
+.f-bottom{
+    height: 75%;
+    width: 100%;
+    /* background-color: blue; */
+    position: relative;
+    border-bottom: 1px solid black;
+} 
+.page1{
+     position: absolute; 
+    left: 285px;
+    top: 15px; 
+    font-size: 17px;
+
+}
+.page2{
+    position: absolute;
+    left: 125px;
+     top: 52px; 
+    font-size: 14px;
+
+}
+
+.gap1{
+     height: 3%; 
+    width: 100%;
+}
+
+.middle{
+    height: 30%;
+    width: 100%;
+    /* background-color:blue; */
+    display: flex;
+}
+.first{
+    height: 100%;
+    width: 30%;
+    /* background-color: pink; */
+    border-right: 1px solid black;
+    position: relative;
+}
+.f-h1{
+    position: absolute;
+    top: 0px;
+    left: 70px;
+    
+}
+.f-pre{
+    position: absolute;
+    top: 35px;
+    left: 80px;
+    font-size: 11px;
+    color: blue;
+}
+.second{
+    height: 100%;
+    width: 40%;
+    /* border-right: 1px solid black; */
+    position: relative;
+
+    /* background-color: yellow; */
+}
+.box{
+    height: 75px;
+    width: 75px;
+    background-color: blue;
+    border-radius: 50%;
+    border: 5px double black;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    overflow: hidden;
+
+}
+.img{
+    height: 70px;
+    width: 70px;
+}
+.s-p{
+    position: absolute;
+
+    left: 95px;
+    font-size: 17px;
+    top: 22px;
+}
+.s-p2{
+    position: absolute;
+    top: 90px;
+    left: 20px;
+}
+.s-p3{
+    position: absolute;
+    left: 95px;
+    top: 62px;
+}
+.third{
+    height: 100%;
+    width: 30%;
+    /* background-color: green; */
+}
+.icon{
+    display: flex;
+    gap: 20px;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.mobile{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.location{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.email{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.gap2{
+    height: 3%;
+    width: 100%;
+}
+.bottom{
+    height: 30.5%;
+    width: 100%;
+    display: flex;
+
+}
+.b-first{
+    height: 100%;
+    width: 30%;
+     /* background-color: pink;   */
+    border-right: 1px solid black;
+    position: relative;
+}
+.b-heading{
+    position: absolute;
+    top: 0px;
+    left: 8px;
+}
+.b-pre{
+    position: absolute;
+    top: 40px;
+    right: 10px;
+    color: blue;
+}
+.b-second{
+    height: 100%;
+    width: 30%;
+    /* background-color: yellow; */
+    position: relative;
+}
+.b-p{
+    position: absolute;
+    left: 20px;
+
+}
+.b-third{
+    height: 90%;
+    width: 40%;
+    /* background-color: blue; */
+    
+}
+.a1{
+    width: 90%;
+    height: 10%;
+    background-color: green;
+    margin: 10px 0 0 5%;
+}
+.a2{
+    width: 90%;
+    height: 10%;
+    margin: 10px 0 0 5%;
+    display: flex;
+    
+}
+.a3{
+    width: 90%;
+    height: 10%;
+    margin: 10px 0 0 5%;
+    display: flex;
+    
+
+}
+.a4{
+    width: 90%;
+    height: 10%;
+    margin: 10px 0 0 5%;
+    display: flex;
+}
+p{
+   display: flex;
+   justify-content: center;
+}
+.left1{
+    height: 100%;
+    width: 60%;
+    background-color: green;
+}
+.right2{
+    height: 100%;
+    width: 40%;
+    background: red;
+}
+.left3{
+    height: 100%;
+    width: 40%;
+    background-color: green;
+}
+.right4{
+    height: 100%;
+    width: 60%;
+    background: red;
+}
+.left5{
+    height: 100%;
+    width: 30%;
+    background-color: green;
+}
+.right6{
+    height: 100%;
+    width: 70%;
+    background: red;
+}
